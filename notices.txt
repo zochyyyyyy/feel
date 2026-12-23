@@ -1,0 +1,41 @@
+FEEL: NOTICES
+
+This page draws with one library that others wrote:
+
+three.js (https://threejs.org), version 0.188
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+The few lines that load the parts of the page come from Vite (https://vite.dev), under the same MIT License: Copyright (c) 2019-present, VoidZero Inc. and Vite contributors.
+
+The shell of the machine: Model created with Meshy (https://www.meshy.ai), from a picture of our own design, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by us: cleaned, reduced and fitted to the outline of the machine; its last plate laid anew, without the round knob it had; its foot drawn in; materials of our own.
+
+Everything else was made for this page with an AI coding agent (Claude): the code, the drawn furniture and patterns, the sounds (made by the browser while the page runs), and the small network with its weights, trained on rooms simulated by the same code. No other outside data, pictures, recordings, fonts or models are used. The typeface is one that is already on your device.
+
+The methods are known ones and are not claimed as new:
+Pose graph: F. Lu, E. Milios, "Globally Consistent Range Scan Alignment for Environment Mapping", Autonomous Robots, 1997.
+Comparing what it feels with what it remembers: E. Olson, "Real-Time Correlative Scan Matching", ICRA 2009.
+Belief about occupied places: K. Doherty, J. Wang, B. Englot, "Bayesian Generalized Kernel Inference for Occupancy Map Prediction", ICRA 2017.
+A network that takes a set of points: C. Qi, H. Su, K. Mo, L. Guibas, "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation", CVPR 2017.
+A real robot that mapped by whiskers: C. Fox, M. Evans, M. Pearson, T. Prescott, "Tactile SLAM with a biomimetic whiskered robot", ICRA 2012. That robot used a different method; no code or data of theirs is used here.
+
+The page sends nothing anywhere and stores nothing.
