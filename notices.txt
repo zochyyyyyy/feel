@@ -27,7 +27,7 @@ THE SOFTWARE.
 
 The few lines that load the parts of the page come from Vite (https://vite.dev), under the same MIT License: Copyright (c) 2019-present, VoidZero Inc. and Vite contributors.
 
-The shell of the machine: Model created with Meshy (https://www.meshy.ai), from a picture of our own design, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by us: cleaned, reduced and fitted to the outline of the machine; its last plate laid anew, without the round knob it had; its foot drawn in; materials of our own.
+The shell of the machine: Model created with Meshy (https://www.meshy.ai), from a picture of our own design, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by us: cleaned, reduced and fitted to the outline of the machine; its last plate laid anew, without the round knob it had; its foot drawn in; the detail lost in reducing laid back over it as a small picture; materials of our own.
 
 Everything else was made for this page with an AI coding agent (Claude): the code, the drawn furniture and patterns, the sounds (made by the browser while the page runs), and the small network with its weights, trained on rooms simulated by the same code. No other outside data, pictures, recordings, fonts or models are used. The typeface is one that is already on your device.
 
